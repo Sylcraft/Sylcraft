@@ -1,21 +1,46 @@
 # Bonjour, moi c'est Sylvain !
 
-**Développeur & créatif numérique**  
-*Code • Design • Illustration • 3D • Intelligence artificielle*
+**Développeur logiciel & créatif numérique**
 
-Je m'intéresse à la rencontre entre technologie, création et résolution de problèmes.
+*Développement Full Stack • Intelligence artificielle • Automatisation • Création numérique*
 
-Mon parcours en développement m'a permis de travailler sur des applications web, des API et des bases de données. En parallèle, je cultive une pratique artistique autour du dessin, du design et de la 3D.
+Je m'intéresse à la rencontre entre technologie, créativité et résolution de problèmes.
 
-### Ma manière de travailler
+Mon parcours professionnel m'a amené à développer des applications web, des interfaces utilisateur, des API et des solutions intégrant l'intelligence artificielle et des services tiers.
 
-J'intègre l'intelligence artificielle et l'automatisation dans mon processus de développement pour gagner en efficacité, accélérer les expérimentations et me concentrer sur les décisions essentielles.
+## Développement & ingénierie logicielle
 
-Je privilégie une approche pragmatique : **comprendre les besoins, choisir les bons outils, vérifier les résultats et produire des solutions fiables et maintenables.**
+Je travaille principalement avec l'écosystème JavaScript/TypeScript et Python. Je m'intéresse également à l'architecture logicielle, à la qualité du code, aux tests, à la sécurité et à la conception de solutions maintenables.
 
-### Technologies & domaines
+## Intelligence artificielle & automatisation
 
-- **Développement :** JavaScript, TypeScript, Python, React, Next.js, Node.js
-- **Backend & données :** Express, SQL, MySQL, Supabase, API REST
-- **Création numérique :** UI/UX, design graphique, illustration, modélisation 3D
-- **Méthodes & outils :** Git, GitHub, Docker, développement assisté par IA, automatisation
+J'utilise et j'expérimente différents outils et approches : assistants de programmation, agents IA, RAG, modèles locaux, protocole MCP, intégration d'API et workflows automatisés.
+
+Je cherche à exploiter ces technologies efficacement tout en conservant la maîtrise des décisions et des résultats.
+
+## Technologies & outils
+
+| Domaine | Technologies |
+|---|---|
+| Langages | JavaScript, TypeScript, Python, SQL |
+| Frontend | React, Next.js |
+| Backend | Node.js, Express, API REST |
+| Bases de données | PostgreSQL, MySQL, Supabase |
+| IA | OpenAI, Anthropic, Gemini, RAG, MCP, agents IA, modèles locaux |
+| Automatisation | n8n, workflows, intégration d'API |
+| Intégrations | HubSpot, Stripe, Resend |
+| DevOps | Git, GitHub, Docker, CI/CD, Vercel |
+| CMS | WordPress, Squarespace |
+| Création numérique | Blender, Unity, Photoshop, Illustrator, Krita, UI/UX |
+
+## Création numérique
+
+En parallèle du développement, je cultive une pratique créative autour du dessin, de l'illustration, du design graphique, de la modélisation 3D et du développement de jeux vidéo.
+
+## Ma manière de travailler
+
+Comprendre les problèmes, expérimenter, choisir les outils adaptés, vérifier les résultats et transformer les idées en réalisations concrètes.
+
+## Me contacter
+
+Pour me contacter, vous pouvez m'envoyer un DM sur [X](https://x.com/sylcraft_dev)
